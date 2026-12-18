@@ -1,0 +1,4 @@
+# The assessments: 10 seconds of grace after a deadline, ROLE_ASSESSMENT_GRADER for the markers and
+# ROLE_ASSESSMENT_MANAGER for the managers of the bank. See vendor/phil/assessment-bundle/doc/configuration.md for
+# every option.
+phil_assessment: ~
