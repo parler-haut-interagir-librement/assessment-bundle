@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=f9ff81b3712d73806e5dd6baeca25e2acf6540f32a34280e32aef3032c0cef8d -->
+<!-- phil-dev source-sha256=579e95f0d8b3f09324880e3647d195cadf095ca944dcca564a0a8cea74b95693 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,23 @@
 Tous les changements notables de `phil/assessment-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-22
+
+### Modifié
+
+- Le test navigateur charge la feuille de style du kit UX de sa propre copie de travail, et non plus celle du dépôt
+  principal.
+- La liste des tentatives à corriger lit chaque question une seule fois, quel que soit le nombre de tentatives qui
+  l'ont montrée : elle lisait chaque question de chaque tentative.
+- Un test tient la liste des tentatives à corriger à son nombre de requêtes, afin qu'aucune requête ne s'ajoute pour
+  chaque ligne. Les dépendances de développement prennent `phil/dev-tools`, dont `QueryBudget` les compte.
+
+### Sécurité
+
+- Exige `twig/twig` 3.32.1 : la version de sécurité de Twig du 2026-12-21 corrige les avis sur les versions antérieures,
+  qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé), `CVE-2026-156288`, `CVE-2026-156285` et
+  `CVE-2026-156286`.
 
 ## 0.1.0-alpha - 2026-12-18
 
@@ -66,4 +83,3 @@ Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://k
   `CVE-2026-149630`, `CVE-2026-149636`, `CVE-2026-149646`, `CVE-2026-150097` et `CVE-2026-151743` ; `symfony/routing`
   `CVE-2026-149619`, `CVE-2026-149620` et `CVE-2026-149621` ; `symfony/security-core` `CVE-2026-149612`,
   `CVE-2026-151742` et `CVE-2026-149627`.
-
