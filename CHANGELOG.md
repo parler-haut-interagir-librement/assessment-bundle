@@ -6,6 +6,27 @@ All notable changes to `phil/assessment-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2026-12-26
+
+### Changed
+
+- The questions of a result, of an attempt to grade and of the page of a question are cards by their `article`, without
+  the class `isCard`. They need `phil/ux-css` 0.9: with an earlier one, they lose their frame.
+- The notices of the pages are marked `data-slot="alert"`, without the class `isAlert`, which `phil/ux-css` 0.9 no longer
+  has. They need `phil/ux-css` 0.8 or later: with an earlier one, they lose their look.
+- The development requirements accept `phil/privacy-bundle` 0.7, the minor version its main branch opens, as well as
+  0.6.
+- Requires `phil/assessment` 0.1.2-alpha; earlier versions are no longer accepted.
+
+### Fixed
+
+- The browser test dresses the pages with the stylesheet of `phil/ux-css`. It loaded that of the kit's own test page, which
+  dresses nothing, and found the links of a table too small for a finger.
+
+### Security
+
+- Requires `phil/import-wizard` 0.3.2-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.1-alpha - 2026-12-22
 
 ### Changed

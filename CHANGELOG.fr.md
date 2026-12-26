@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=579e95f0d8b3f09324880e3647d195cadf095ca944dcca564a0a8cea74b95693 -->
+<!-- phil-dev source-sha256=f004bc1628ab5074aee7614b5e7509a3072d504e8294189ae39f831e1a635df6 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,29 @@
 Tous les changements notables de `phil/assessment-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2026-12-26
+
+### Modifié
+
+- Les questions d'un résultat, d'une tentative à corriger et de la page d'une question sont des cartes par leur
+  `article`, sans la classe `isCard`. Elles demandent `phil/ux-css` 0.9 : avec une version antérieure, elles perdent
+  leur cadre.
+- Les avis des pages sont marqués `data-slot="alert"`, sans la classe `isAlert`, que `phil/ux-css` 0.9 n'a plus. Il leur
+  faut `phil/ux-css` 0.8 ou plus : avec une version antérieure, ils perdent leur allure.
+- Les dépendances de développement acceptent `phil/privacy-bundle` 0.7, la version mineure qu'ouvre sa branche
+  principale, ainsi que 0.6.
+- Exige `phil/assessment` 0.1.2-alpha ; les versions antérieures ne sont plus acceptées.
+
+### Corrigé
+
+- Le test navigateur habille les pages avec la feuille de style de `phil/ux-css`. Il chargeait celle de la page d'essai du
+  kit, qui n'habille rien, et trouvait les liens d'un tableau trop petits pour le doigt.
+
+### Sécurité
+
+- Exige `phil/import-wizard` 0.3.2-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.1.1-alpha - 2026-12-22
 
